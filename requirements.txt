@@ -1,0 +1,10 @@
+Flask
+gunicorn
+numpy
+pandas
+scikit-learn
+<<<<<<< HEAD
+joblib
+=======
+joblib
+>>>>>>> 552df70 (Moved requirements.txt to CropPrediction)
